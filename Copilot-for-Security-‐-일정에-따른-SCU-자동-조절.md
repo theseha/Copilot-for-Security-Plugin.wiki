@@ -16,6 +16,7 @@ Bloc Container를 추가로 생성합니다.
 아래의 리소스를 생성할 Code를 담은 Template과 Parameter 파일을 생성 후 Blob Container에 업로드 합니다.
 
 **[Template.json]**
+
 ---------------------------------------------------------------------------------------------------------
 {
     "$schema": "http://schema.management.azure.com/schemas/2014-04-01-preview/deploymentTemplate.json#",
@@ -55,6 +56,7 @@ Bloc Container를 추가로 생성합니다.
 ---------------------------------------------------------------------------------------------------------
 
 **[Parameter1.json]**
+
 ---------------------------------------------------------------------------------------------------------
 {
     "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
@@ -85,6 +87,7 @@ Bloc Container를 추가로 생성합니다.
   - geo는 위 Location의 값에 따라 해당 지역 값을 넣어주시면 됩니다.
 
 **[Parameter2.json]**
+
 ---------------------------------------------------------------------------------------------------------
 {
     "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
