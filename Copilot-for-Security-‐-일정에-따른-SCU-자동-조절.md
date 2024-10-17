@@ -16,7 +16,7 @@ Bloc Container를 추가로 생성합니다.
 아래의 리소스를 생성할 Code를 담은 Template과 Parameter 파일을 생성 후 Blob Container에 업로드 합니다.
 
 **[Template.json]**
-[Template.json](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/template.json)
+[Template.json](https://raw.githubusercontent.com/theseha/Copilot-for-Security-Plugin/refs/heads/main/template.json)
 
 **[Parameter1.json]**
 [Parameter1.json](https://raw.githubusercontent.com/theseha/Copilot-for-Security-Plugin/refs/heads/main/parameter1.json)
@@ -27,30 +27,7 @@ Bloc Container를 추가로 생성합니다.
   - geo는 위 Location의 값에 따라 해당 지역 값을 넣어주시면 됩니다.
 
 **[Parameter2.json]**
-
----------------------------------------------------------------------------------------------------------
-{
-    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
-    "contentVersion": "1.0.0.0",
-    "parameters": {
-        "capacityName": {
-            "value": "aliasscu"
-        },
-        "location": {
-            "value": "eastus"
-        },
-        "numberOfUnits": {
-            "value": 1
-        },
-        "crossGeoCompute": {
-            "value": "Allowed"
-        },
-        "geo": {
-            "value": "US"
-        }
-    }
-}
----------------------------------------------------------------------------------------------------------
+[Parameter2.json](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/parameter2.json)
   - 위의 Parameter1.json의 변수와 모든 값을 유지해 주시되, numberOfUnits만 비업무 시간 또는 휴일과 같이 분석 및 조사 작업을 대체로 하지 않을 경우를 가정하여 숫자를 적어주시면 됩니다. 보안의 영역은 혹시 모를 사건에 신속하게 대응해야 할 경우가 있기 때문에 0 보다는 적어도 1로 지정하시는 것을 권장드리며, embedded mode에서 insights 분석을 하기 위해서라도 일부 SCU를 유지하는 것을 권장드립니다.
 
 이렇게 파일을 생성하셨다면, 이 3개의 파일을 처음에 생성한 Blob Container에 업로드 합니다. 
