@@ -16,46 +16,7 @@ Bloc Container를 추가로 생성합니다.
 아래의 리소스를 생성할 Code를 담은 Template과 Parameter 파일을 생성 후 Blob Container에 업로드 합니다.
 
 **[Template.json]**
-
----------------------------------------------------------------------------------------------------------
-"""
-{
-    "$schema": "http://schema.management.azure.com/schemas/2014-04-01-preview/deploymentTemplate.json#",
-    "contentVersion": "1.0.0.0",
-    "parameters": {
-
-        "capacityName": {
-            "type": "String"
-        },
-        "location": {
-            "type": "String"
-        },
-        "numberOfUnits": {
-            "type": "Int"
-        },
-        "crossGeoCompute": {
-            "type": "String"
-        },
-        "geo": {
-            "type": "String"
-        }
-    },
-    "resources": [
-        {
-            "type": "Microsoft.SecurityCopilot/capacities",
-            "apiVersion": "2023-12-01-preview",
-            "name": "[parameters('capacityName')]",
-            "location": "[parameters('location')]",
-            "properties": {
-                "numberOfUnits": "[parameters('numberOfUnits')]",
-                "crossGeoCompute": "[parameters('crossGeoCompute')]",
-                "geo": "[parameters('geo')]"
-            }
-        }
-    ]
-}
-"""
----------------------------------------------------------------------------------------------------------
+[https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/template.json](Template.json)
 
 **[Parameter1.json]**
 
