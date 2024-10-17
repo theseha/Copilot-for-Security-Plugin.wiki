@@ -1,8 +1,5 @@
 Security Copilot은 기본적으로 Prompt 기반으로 보안에 관련된 정보를 찾거나 조사 및 분석을 하는 Tool 입니다. 따라서, Prompt 작업을 간소화 및 자동화 시킨다면 더 많은 효율성을 확보할 수 있습니다. 이를 도울 수 있는 기능이 Promptbook이라는 것이 있습니다. Prompt 2개 이상을 한번에 동작시키는 방식입니다. 
 
-Standalone Portal에서 기본 Template으로 제공드리는 Promptbook이 있고, Customized promptbook을 새로 만들 수도 있습니다.
-![Promptbook](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Promptbook.png)
-
 하나의 Promptbook을 예시로 확인하면, 아래는 Microsoft 365 Defender 를 통해 Incident를ecurity Copilot은 기본적으로 Prompt 기반으로 보안에 관련된 정보를 찾거나 조사 및 분석을 하는 Tool 입니다. 따라서, Prompt 작업을 간소화 및 자동화 시킨다면 더 많은 효율성을 확보할 수 있습니다. 이를 도울 수 있는 기능이 Promptbook이라는 것이 있습니다. Prompt 2개 이상을 한번에 동작시키는 방식입니다. 
 
 Standalone Portal에서 기본 Template으로 제공드리는 Promptbook이 있고, Customized promptbook을 새로 만들 수도 있습니다.
