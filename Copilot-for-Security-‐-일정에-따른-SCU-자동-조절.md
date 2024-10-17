@@ -16,35 +16,10 @@ Bloc Container를 추가로 생성합니다.
 아래의 리소스를 생성할 Code를 담은 Template과 Parameter 파일을 생성 후 Blob Container에 업로드 합니다.
 
 **[Template.json]**
-[https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/template.json](Template.json)
+[Template.json](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/template.json)
 
 **[Parameter1.json]**
-
----------------------------------------------------------------------------------------------------------
-"""
-{
-    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
-    "contentVersion": "1.0.0.0",
-    "parameters": {
-        "capacityName": {
-            "value": "aliasscu"
-        },
-        "location": {
-            "value": "eastus"
-        },
-        "numberOfUnits": {
-            "value": 2
-        },
-        "crossGeoCompute": {
-            "value": "Allowed"
-        },
-        "geo": {
-            "value": "US"
-        }
-    }
-}
-"""
----------------------------------------------------------------------------------------------------------
+[Parameter1.json](https://raw.githubusercontent.com/theseha/Copilot-for-Security-Plugin/refs/heads/main/parameter1.json)
   - CapacityName 변수에 "aliasscu"라고 쓰여진 값을 본인의 SCU 이름으로 치환합니다. 이 이름으로 SCU가 생성될 겁니다.
   - Location은 현재 선택할 수 있는 옵션에는 한국이 없습니다. US, UK, EU, AU 중 가장 기본인 eastus로 지정했습니다만, 원하시는 지역으로 변경하셔도 됩니다.
   - numbeOfUnites는 SCU의 단위를 지정하는 변수입니다. Parameter1.json에는 평상시 업무시간에 사용할 만큼의 단위를 지정하시면 됩니다. 이 예시에서는 2로 지정하였으나, 필요에 따라 5 또는 10 과 같이 SOC에서 분석 및 조사 작업을 할 때의 기준으로 필요한 양 만큼 숫자로 지정하시면 됩니다.
