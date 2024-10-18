@@ -32,7 +32,15 @@ Prompt들을 동일한 Session으로 연결해 주지 않는다면, 이전 Promp
 
 ![SessionId](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/SessionId.png)
 
-이 Logic App에 에러가 없다면, 저장 후 실행을 합니다. 그러면, 아래와 같이 HTML 형태의 메일이 온 것을 확인 할 수 있습니다.
+이 Logic App에 에러가 없다면, 저장 후 실행을 합니다. 그러면, 아래와 같이 Security Copilot의 Standalone Partal에서 3개의 Prompt가 하나의 Session에서 실행이 된 것을 알 수 있습니다. 
+
+![TBResult1](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/TBCopilotResult1.png)
+
+![TBResult2](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/TBCopilotResult2.png)
+
+![TBResult3](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/TBCopilotResult3.png)
+
+그리고, Logic App에서 지정한 대로 위 결과를 이메일로 HTML 형태로 전송할 것 까지 확인할 수 있습니다.
 
 ![Email](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/TBCopilotEmail.png)
 
