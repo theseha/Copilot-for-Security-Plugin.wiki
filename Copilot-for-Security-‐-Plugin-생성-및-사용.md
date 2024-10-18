@@ -27,4 +27,8 @@ yaml 또는 json 포맷으로 해당 서비스의 Plugin을 생성하여 업로�
 
 ## 2. Plugin 생성 및 연동
 
+custom plugin에는 3가지 형태가 있습니다.
+  1) API
+  2) GPT
+  3) KQL
 
