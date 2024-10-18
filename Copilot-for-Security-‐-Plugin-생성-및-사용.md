@@ -7,12 +7,12 @@ Security Copilot은 여러 데이터 소스로 부터의 데이터를 처리하�
 
 Plugin 은 4개의 영역으로 구분되어 있습니다.
 
-  1) Microsoft
-  2) Non-Microsoft
+  1) Microsoft [details](https://learn.microsoft.com/en-us/copilot/security/plugin-overview#microsoft-plugins)
+  2) Non-Microsoft [details](https://learn.microsoft.com/en-us/copilot/security/plugin-overview#other-plugins)
   3) 웹 사이트
   4) 사용자 지정
 
-Microsoft와 Non-Microsoft Plugin 모두 계속해서 추가될 예정입니다.  
+Microsoft와 Non-Microsoft Plugin 모두 계속해서 추가될 예정이고 각 Plugin별 상세 기능 및 설정 방법은 위의 'details'의 링크에 설명되어 있습니다. 
 
 ![MS Plugin](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Plugin1.png)
 
