@@ -64,6 +64,9 @@ manifest file의 SkillGroups - Settings에는 해당 Plugin의 상세 정보를 
 
 [hibp_openapispec.yaml](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp_openapispec.yaml)
 
+Plugin 은 1) API, 2) GPT, 3) KQL, 이렇게 3가지 방식이 있습니다. 위에서 살펴본 방식은 API 방식에 해당하며, API를 통한 외부 서비스를 연동하는 것뿐이 아니라, GPT 및 KQL방식을 통해 Prompt에 대한 답변의 정확도와 확장성을 확보할 수 있습니다. 
 
-Community에서 이미 만들어 놓은 Plugin 파일들과 그 외의 다른 정보들은 아래 GitHut에서 확인 가능합니다.
+GPT와 KQL의 각각에 대한 설명은 [GPT - Plugin](https://learn.microsoft.com/en-us/copilot/security/plugin-gpt) [KQL - Plugin](https://learn.microsoft.com/en-us/copilot/security/plugin-kql) 에서 확인 가능합니다.
+
+또한 Community에서 이미 만들어 놓은 Plugin 파일들과 그 외의 다른 정보들은 아래 GitHut에서 확인 가능합니다.
 [Microsoft Copilot for Security](https://github.com/Azure/Copilot-For-Security/tree/main/Plugins) 
