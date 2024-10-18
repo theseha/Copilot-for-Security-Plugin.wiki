@@ -64,3 +64,6 @@ manifest file의 SkillGroups - Settings에는 해당 Plugin의 상세 정보를 
 
 [hibp_openapispec.yaml](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp_openapispec.yaml)
 
+
+Community에서 이미 만들어 놓은 Plugin 파일들과 그 외의 다른 정보들은 아래 GitHut에서 확인 가능합니다.
+[Microsoft Copilot for Security](https://github.com/Azure/Copilot-For-Security/tree/main/Plugins) 
