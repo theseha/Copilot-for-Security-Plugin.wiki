@@ -27,6 +27,23 @@ yaml 또는 json 포맷으로 해당 서비스의 Manifest file을 생성하여 
 
 ## 2. Plugin 생성 및 연동
 
+먼저, 하나의 예시를 살펴보겠습니다. Have I Been Pwned 라는 서비스를 통해 빠르게 비밀번호가 유출되었는지 확인을 할 수 있는 Plugin을 연동해보겠습니다.
+
+'사용자 지정' 부분에 새로운 Plugin이 연동되어 있는 것이 보이고, 활성화까지 되어있는 것을 알 수 있습니다. 이름과 간단한 설명까지 나와 있습니다.
+![hibp1](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp1.png)
+
+Prompt bar에서 바로 선택할 수 있는 시스템 기능 옵션 리스트에도 검색이 됩니다.
+![hibp2](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp2.png)
+
+이 Plugin을 선택하니, prompt bar에 정의된 대로 parameter를 받는 prompt가 알아서 작성됩니다.
+![hibp3](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp3.png)
+
+parameter를 입력 후 prompt를 실행시켰더니, 아래와 같은 결과를 확인할 수 있었습니다. 상단의 'Chose Have I Been Pwned' 라는 문구를 통해서, 이 prompt의 결과는 Have I Been Pwned라는 Plugin을 선택해서 답변을 내 놓았다는 것을 확인할 수 있습니다. 그리고, 답변의 결과로서 해당 비밀번호가 유출되었는지에 대한 여부도 확인을 할 수 있었습니다.
+![hibp4](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp4.png)
+
+이 작업을 위해서 아래의 Manifest file을 생성했습니다.
+[hibp.yaml](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp.yaml)
+
 custom plugin에는 3가지 형태가 있습니다.
   1) API
   2) GPT
