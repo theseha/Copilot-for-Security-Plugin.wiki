@@ -20,7 +20,7 @@ Microsoft와 Non-Microsoft Plugin 모두 계속해서 추가될 예정이고 각
 
 ![Web plugin](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Plugin2.png)
 
-yaml 또는 json 포맷으로 해당 서비스의 Plugin을 생성하여 업로드해 주시면 바로 연동이 가능합니다.
+yaml 또는 json 포맷으로 해당 서비스의 Manifest file을 생성하여 업로드해 주시면 바로 연동이 가능합니다.
 
 ![custom plugin](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Plugin3.png)
 
