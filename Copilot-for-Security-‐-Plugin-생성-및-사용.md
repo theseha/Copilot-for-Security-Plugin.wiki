@@ -30,19 +30,36 @@ yaml 또는 json 포맷으로 해당 서비스의 Manifest file을 생성하여 
 먼저, 하나의 예시를 살펴보겠습니다. Have I Been Pwned 라는 서비스를 통해 빠르게 비밀번호가 유출되었는지 확인을 할 수 있는 Plugin을 연동해보겠습니다.
 
 '사용자 지정' 부분에 새로운 Plugin이 연동되어 있는 것이 보이고, 활성화까지 되어있는 것을 알 수 있습니다. 이름과 간단한 설명까지 나와 있습니다.
+
 ![hibp1](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp1.png)
 
 Prompt bar에서 바로 선택할 수 있는 시스템 기능 옵션 리스트에도 검색이 됩니다.
+
 ![hibp2](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp2.png)
 
 이 Plugin을 선택하니, prompt bar에 정의된 대로 parameter를 받는 prompt가 알아서 작성됩니다.
+
 ![hibp3](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp3.png)
 
 parameter를 입력 후 prompt를 실행시켰더니, 아래와 같은 결과를 확인할 수 있었습니다. 상단의 'Chose Have I Been Pwned' 라는 문구를 통해서, 이 prompt의 결과는 Have I Been Pwned라는 Plugin을 선택해서 답변을 내 놓았다는 것을 확인할 수 있습니다. 그리고, 답변의 결과로서 해당 비밀번호가 유출되었는지에 대한 여부도 확인을 할 수 있었습니다.
+
 ![hibp4](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp4.png)
 
 이 작업을 위해서 아래의 Manifest file을 생성했습니다.
+
 [hibp.yaml](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp.yaml)
+
+이 예시처럼 API를 통해 3rd Party 서비스와 Security Copilot을 연동하기 위해서는 manifest file을 생성하는 과정이 필요합니다. manifest file 생성하는 방법에 대해서는 Microsoft의 Learn 사이트에 상세한 정보가 공유되어 있습니다. [https://learn.microsoft.com/en-us/copilot/security/custom-plugins](https://learn.microsoft.com/en-us/copilot/security/custom-plugins)
+
+Manifest File에는 크게 2개의 Key가 필요합니다. Descriptor 와 SkillGroups 입니다.
+Descriptor에는 아래 표처럼, 여러 Field 값을 가질 수 있지만 'Required' 열에 'Yes'라고 표시된 Field는 필수로 작성이 필요하며, 그 외에는 경우에 따라 생략해도 괜찮습니다. Name은 사용자가 어떤 Plugin인지 확인하기 위해 직관적인 이름으로 지어야 하며, Description은 Security Copilot이 prompt의 요청 기반으로 어떤 plugin을 통해 정보를 가져다 줄지 판단할 때 근거로 사용하기 때문에, 상세하고 이해하기 쉽게 풀어서 작성해야 합니다.
+
+![Descriptor](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Descriptor.png)
+
+SkillGroups의 경우, Format이 무엇이냐에 따라 Settings 또는 Skills의 Field 값이 요구됩니다. 위의 예시의 경우, API 포맷이었기 때문에 Settings만 작성하였습니다.
+
+![SkillGroups](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/SkillGroups.png)
+
 
 custom plugin에는 3가지 형태가 있습니다.
   1) API
