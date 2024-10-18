@@ -38,7 +38,7 @@ Standalone Portal에서 기본 Template으로 제공드리는 Promptbook이 있�
 
   - 이 외에는 마지막으로 내부 보고용으로 Executive Summary를 작성하게끔 Prompt를 추가하면, 시간을 더 절약할 수 있습니다.
 
-## Promptbook에 Variable 사용
+## 3. Promptbook에 Variable 사용
 
 Promptbook을 만들기 위해서는 먼저 동일한 세션 내에서 prompt를 각각 실행합니다. 각 prompt 마다 좌측에 checkbox가 있는데, 필요한 prompt만 선택 또는 최상단의 checkbox 선택을 통해서 전체 prompt를 선택합니다. 그럼 상단 우측에 promptbook을 만들기 위한 아이콘을 선택합니다.
 ![pb](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Promptbook%20creation1.png)
