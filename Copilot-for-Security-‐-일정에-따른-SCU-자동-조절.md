@@ -9,7 +9,7 @@ SCU를 일정에 따라 자동으로 조정하기 위해서 여러 방법을 사
 Storage Account를 생성하고,
 ![Storage Account](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Storage%20Account.png)
 
-Bloc Container를 추가로 생성합니다.
+Blob Container를 추가로 생성합니다.
 ![Blob Container](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Blob%20Container.png)
 
 그 다음에는 
