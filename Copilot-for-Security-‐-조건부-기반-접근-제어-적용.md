@@ -5,7 +5,7 @@ Conditional Access는 여러 조건을 적용할 수 있도록 지원을 합니�
 이 때, App으로 인식이되기 위해서는 Entra ID에서 해당 App을 인식할 수 있는 상태여야 합니다. Security Copilot은 기본적으로 App으로 인식되는 모델이 아니기 때문에, 추가 작업이 필요합니다. 
 
 ## 1. Security Copilot의 Service Principal을 생성합니다.
-![](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/PowerShell%20Script.png)
+![](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/PowerShell%20Script.png)
 
 _Connect-MgGraph -Scopes "Application.ReadWrite.All"_ 를 실행할 경우 해당 Tenant에 관리자 권한으로 Login을 해야합니다. 그 후, 해당 Permission에 동의를 요구하게 되는데, 승인을 하면 됩니다.
 
