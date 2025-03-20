@@ -39,7 +39,7 @@ Prompt bar에서 바로 선택할 수 있는 시스템 기능 옵션 리스트�
 
 이 Plugin을 선택하니, prompt bar에 정의된 대로 parameter를 받는 prompt가 알아서 작성됩니다.
 
-![hibp3](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/hibp3.png)
+![hibp3](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/hibp3.png)
 
 parameter를 입력 후 prompt를 실행시켰더니, 아래와 같은 결과를 확인할 수 있었습니다. 상단의 'Chose Have I Been Pwned' 라는 문구를 통해서, 이 prompt의 결과는 Have I Been Pwned라는 Plugin을 선택해서 답변을 내 놓았다는 것을 확인할 수 있습니다. 그리고, 답변의 결과로서 해당 비밀번호가 유출되었는지에 대한 여부도 확인을 할 수 있었습니다.
 
