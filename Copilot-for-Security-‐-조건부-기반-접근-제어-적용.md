@@ -15,7 +15,7 @@ _New-MgServicePrincipal -AppId bb5ffd56-39eb-458c-a53a-775ba21277da_ 의 명령�
 
 Entra ID의 Conditional Access에서 App List를 확인하면, Security Copilot이 검색되는 것을 확인할 수 있습니다.
 
-![](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/SC%20Service%20Principal.png)
+![](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/SC%20Service%20Principal.png)
 
 다른 정책들 처럼, 사용자, 위치 등 추가 조건들을 적용하여 Conditional Access 정책을 생성하시면 됩니다.
 
