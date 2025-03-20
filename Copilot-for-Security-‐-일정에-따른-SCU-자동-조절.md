@@ -7,10 +7,10 @@ SCU를 일정에 따라 자동으로 조정하기 위해서 여러 방법을 사
 먼저, 이 과정에서 필요한 리소스 그룹을 새로 생성 또는 기존 그룹 중 지정을 합니다.
 
 Storage Account를 생성하고,
-![Storage Account](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Storage%20Account.png)
+![Storage Account](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/Storage%20Account.png)
 
 Blob Container를 추가로 생성합니다.
-![Blob Container](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Blob%20Container.png)
+![Blob Container](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/Blob%20Container.png)
 
 그 다음에는 
 아래의 리소스를 생성할 Code를 담은 Template과 Parameter 파일을 생성 후 Blob Container에 업로드 합니다.
@@ -31,31 +31,31 @@ Blob Container를 추가로 생성합니다.
   - 위의 Parameter1.json의 변수와 모든 값을 유지해 주시되, numberOfUnits만 비업무 시간 또는 휴일과 같이 분석 및 조사 작업을 대체로 하지 않을 경우를 가정하여 숫자를 적어주시면 됩니다. 보안의 영역은 혹시 모를 사건에 신속하게 대응해야 할 경우가 있기 때문에 0 보다는 적어도 1로 지정하시는 것을 권장드리며, embedded mode에서 insights 분석을 하기 위해서라도 일부 SCU를 유지하는 것을 권장드립니다.
 
 이렇게 파일을 생성하셨다면, 이 3개의 파일을 처음에 생성한 Blob Container에 업로드 합니다. 
-![File upload to blob container](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/File%20Upload.png)
+![File upload to blob container](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/File%20Upload.png)
 
 그 다음에는 Logic Apps에서 이를 사용하기 위해 각 파일의 SAS 토큰과 URL을 생성하고 잠시 메모장에 복사를 해 둡니다.
 *이 때 SAS 만료 기간을 충분히 길게 설정해야 추후 Logic Apps의 Error 핸들링과 같은 운영의 불편성을 제거할 수 있습니다.
-![Generate SAS](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/SAS%20Generation.png)
+![Generate SAS](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/SAS%20Generation.png)
 
 그 다음에는 Logic Apps를 통해 자동화시키는 작업을 수행합니다.
 SCU를 늘리는 작업을 수행할 Logic App과 줄이는 작업을 수행할 Logic App하나씩 해서 총 2개를 생성합니다.
-![Logic Apps](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Logic%20Apps.png)
+![Logic Apps](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/Logic%20Apps.png)
 
 이 때, 생성한 각 Logic App이 해당 리소스 그룹에 내에 함께 저장된 Template.json, Parameter1.json, Parameter2.json 파일들과 Security Copilot 리소스에 접근 권한이 있어야 자동을 제어를 할 수 있습니다. 따라서, 각 Logic App에 Managed Identity를 활성화를 먼저 시킨 후에, 
-![Managed Identity](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Managed%20Identity.png)
+![Managed Identity](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/Managed%20Identity.png)
 
 해당 리소스 그룹에 '기여자 (Contributor)' 권한을 갖도록 설정해줍니다. 
-![Permission](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Permission.png)
+![Permission](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/Permission.png)
   - 역할 할당 추가를 선택합니다.
-![Contributor](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Contributor.png)
+![Contributor](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/Contributor.png)
   - 기여자 권한을 선택합니다.
-![Assign Permission](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Assign%20Permission.png)
+![Assign Permission](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/Assign%20Permission.png)
   - 이 권한을 각각의 Logic App의 Managed Identity에 부여합니다.
 
 그럼, 다시 Logic App으로 돌아와서 App을 디자인 합니다.
-![Logic App Recurrence](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Logic%20App%20recurrence.png)
+![Logic App Recurrence](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/Logic%20App%20recurrence.png)
   - 트리거로 Recurrence 커넥터의 '일정'을 선택하시면, 위의 이미지와 같이 값을 설정할 수 있습니다. 원하시는 '주기'와 '시간'을 입력합니다. 이 때는 SCU를 평상 업무 때를 전제를 할당하기 때문에, SCU를 많이 소비할 시작 시간 기준으로 값을 지정하시면 됩니다.
-![Logic App ARM Template](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/Logic%20App%20ARM%20Template.png)
+![Logic App ARM Template](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/Logic%20App%20ARM%20Template.png)
   - 그 다음, '템플릿 배포 만들기 또는 업데이트' 커넥터를 선택한 후 제일 처음 요청하는 OAuth 인증을 거친 후, 알맞은 구독/리소스 그룹/배포 이름 을 지정하신 후에 템플릿 URI와 매개 변수 URI 항목에 Blob Container에서 확보한 SAS URI (Template.json, Parameter1.json) 값을 각각 추가합니다.
 
 그럼 SCU 자동 배포는 완료되었습니다.
@@ -63,4 +63,4 @@ SCU를 늘리는 작업을 수행할 Logic App과 줄이는 작업을 수행할 
 그 다음 비업무 시간을 위해 SCU를 낮추는 작업을 위해 위에 설정한 것을 그대로 반복하되, 매개 변수 URI에 Parameter2.json의 SAS URI로 지정합니다. 
 
 Logic App의 결과로 아래와 같이 SCU가 생성되는 것을 확인할 수 있습니다.
-![SCU](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/SCU.png)
+![SCU](https://github.com/theseha/Copilot-for-Security-Plugin/blob/main/images/SCU.png)
